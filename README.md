@@ -1,3 +1,6 @@
+To access the app click the following link : https://portfolioraied.netlify.app/
+
+
 Project: Single-file HTML/CSS/JS portfolio for Raied Hassan, dark "Aurora Console" theme (violet→cyan glassmorphism), sections for hero/about/skills/projects/contact.
 Prompts used, roughly:
 
